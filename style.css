@@ -1,0 +1,174 @@
+body{
+    display:flex;
+    flex-direction:column;
+    justify-content: space-between;
+    font-family:'Roboto',sans-serif;
+}
+
+.header{
+    background-color: #1f2937;
+    display:flex;
+    justify-content: space-between;      
+    flex-direction: column;
+    margin:0;
+}
+
+.header-logo{
+    display:flex;
+    justify-content: space-between;
+    align-items:center; 
+    padding-bottom:20px;    
+}
+
+.logo{
+    font-size:24px;
+    color: #f9faf8;
+    padding-left:200px;
+}
+
+.header-links{
+    display:flex;
+    gap:20px;
+    padding-top:30px;
+    padding-right:200px;
+    padding-bottom:20px;
+}
+
+.header-content{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction:row;
+    padding-left:170px;
+    padding-right:200px;  
+}
+
+.header-text{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    padding: 20px;
+}
+
+.main-text{
+    font-size:48px;
+    color:#f9faf8;
+    font-weight: 900;
+}
+
+.header-content .text{
+    font-size:18px;
+    color:#e5e7eb;
+}
+
+.header-content button{
+    background-color:blue;
+    font-size:18px;
+    color:#e5e7eb;
+    width:80px;
+}
+
+.one-piece{
+    width:350px;
+    height: 250px;
+    padding:10px;
+}
+
+a{
+    text-decoration: none;
+    color:white;
+    font-size:18px;
+    color: #e5e7eb;
+}
+
+h1{
+    text-align:center;
+    font-size:36px;
+    color:#1F2937;
+    font-size:900;
+}
+
+.decode{
+display:flex;
+flex-direction: column;
+align-items: center;
+}
+
+.decode img{
+    width:130px;
+    height:130px;
+    padding-bottom: 5px;
+}
+
+.decode .text{
+    width:130px;
+}
+
+.random{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    justify-content: center;
+    padding-left:200px;
+    padding-right:200px;
+    padding-bottom:30px;
+}
+
+.quote{
+    background-color:#e5e7eb;
+    text-align:center;
+    padding-top:30px;
+    padding-bottom:30px;
+}
+
+.quote .text{
+    font-size:18px;
+    color:#1F2937;
+    font-weight:300;
+}
+
+.quote .author{
+    font-weight:bold;
+    padding-left:300px;
+    padding-top:10px; 
+    font-size:18px;
+    color:black  
+}
+
+.sign{
+    background-color:#3882F6;
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:center;
+    margin:50px 400px;
+    height:70px;
+    padding:15px;  
+}
+
+.author{
+    font-size:20px;
+    color:#f9faf8;
+    font-weight:bold;  
+}
+
+.sign .text{
+    font-size:16px;
+    color:#f9faf8;
+}
+
+.button{
+    border-color:#f9faf8;
+    border-width:2px;
+    background-color: #3882F6;
+    color:#f9faf8;
+}
+
+.footer{
+    background-color: #1F2937;
+    color:#f9faf8;
+    text-align:center;
+    padding:20px;
+    font-size:14px;
+    margin-top:10px;
+}
